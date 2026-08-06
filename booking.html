@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book an Appointment | Kalyn Whitney Hair Salon — GA Braids &amp; Styling</title>
+  <meta name="description" content="Book your appointment at Kalyn Whitney Hair Salon in under a minute. Choose your style, date and time — in-salon or home service. Open daily 8AM–9PM.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Great+Vibes&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div id="preloader">
+    <div class="loader-mono">KW</div>
+    <div class="loader-text">Hair Salon</div>
+  </div>
+
+  <header class="navbar on-dark">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-mono">KW</span>
+        <span><span class="brand-name">Kalyn Whitney</span><br><span class="brand-tag">Hair Salon</span></span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="booking.html" class="btn btn-gold nav-cta">Book Now</a>
+      </nav>
+      <button class="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="hero-bg"><img src="images/work-43.jpg" alt="Client with fresh long braids"></div>
+    <div class="container center">
+      <span class="script">Your slot awaits…</span>
+      <h1>Book Your Appointment</h1>
+      <p class="crumbs"><a href="index.html">Home</a> &nbsp;/&nbsp; <span>Booking</span></p>
+    </div>
+  </section>
+
+  <!-- Booking -->
+  <section>
+    <div class="container booking-wrap">
+
+      <!-- Form -->
+      <div class="form-card reveal left">
+        <h3>Reserve Your Slot</h3>
+        <p class="hint">Fill this in and we'll confirm your appointment by text. It takes less than a minute.</p>
+
+        <form id="bookingForm" novalidate>
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="bkName">Client Name <span>*</span></label>
+              <input type="text" id="bkName" placeholder="Your full name" autocomplete="name">
+              <small class="error-msg">Please enter your name.</small>
+            </div>
+            <div class="form-group">
+              <label for="bkPhone">Phone Number <span>*</span></label>
+              <input type="tel" id="bkPhone" placeholder="(404) 000-0000" autocomplete="tel">
+              <small class="error-msg">Please enter a valid phone number.</small>
+            </div>
+            <div class="form-group full">
+              <label for="bkService">Service <span>*</span></label>
+              <select id="bkService">
+                <option value="" disabled selected>Choose your style…</option>
+                <!-- Options are filled automatically from the price list (script.js) -->
+              </select>
+              <small class="error-msg">Please choose a service.</small>
+            </div>
+            <div class="form-group">
+              <label for="bkDate">Preferred Date <span>*</span></label>
+              <input type="date" id="bkDate">
+              <small class="error-msg">Please pick a date.</small>
+            </div>
+            <div class="form-group">
+              <label for="bkTime">Preferred Time <span>*</span></label>
+              <select id="bkTime">
+                <option value="" disabled selected>Choose a time…</option>
+                <!-- 8AM–9PM slots filled by script.js -->
+              </select>
+              <small class="error-msg">Please pick a time.</small>
+            </div>
+            <div class="form-group full">
+              <label>Appointment Location <span>*</span></label>
+              <div class="radio-row">
+                <label class="radio-chip"><input type="radio" name="place" value="In-Salon (GA)" checked><span><i class="fa-solid fa-store"></i> In-Salon</span></label>
+                <label class="radio-chip"><input type="radio" name="place" value="Home Service (Traveling Braider)"><span><i class="fa-solid fa-house"></i> Home Service</span></label>
+              </div>
+            </div>
+            <div class="form-group full">
+              <label for="bkNotes">Notes (optional)</label>
+              <textarea id="bkNotes" placeholder="Preferred length, color, inspo details, your address for home service…"></textarea>
+            </div>
+          </div>
+          <button type="submit" class="btn btn-gold" style="width:100%;margin-top:26px">Review &amp; Send Request <i class="fa-solid fa-arrow-right"></i></button>
+          <p class="form-note"><i class="fa-solid fa-lock"></i> A deposit is required to confirm all appointments. We'll text you the details.</p>
+        </form>
+      </div>
+
+      <!-- Side info -->
+      <aside class="booking-side reveal right">
+        <div class="info-card">
+          <h3>Booking Details</h3>
+          <ul>
+            <li><i class="fa-solid fa-clock"></i><div><b>Hours</b><p>Monday – Sunday · 8:00 AM – 9:00 PM</p></div></li>
+            <li><i class="fa-solid fa-phone"></i><div><b>Phone / Text</b><p><a href="tel:4042594335">(404) 259-4335</a></p></div></li>
+            <li><i class="fa-solid fa-envelope"></i><div><b>Email</b><p><a href="mailto:salon6052@gmail.com">salon6052@gmail.com</a></p></div></li>
+            <li><i class="fa-solid fa-location-dot"></i><div><b>Location</b><p>Georgia, United States · Home service available</p></div></li>
+          </ul>
+        </div>
+        <div class="steps-card">
+          <h4>How It Works</h4>
+          <ol>
+            <li>Fill in the form and send your request by text, WhatsApp, or email.</li>
+            <li>We reply to confirm your slot and send deposit details.</li>
+            <li>Pay the small deposit — your appointment is locked in.</li>
+            <li>Show up (or we come to you) and leave gorgeous. 💛</li>
+          </ol>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- Confirmation modal -->
+  <div class="modal" id="bookingModal">
+    <div class="modal-box">
+      <button class="modal-close" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+      <div class="check-ring"><i class="fa-solid fa-check"></i></div>
+      <h3>Almost Done!</h3>
+      <p>Review your request, then send it to us with one tap.</p>
+      <ul class="summary">
+        <li><span>Name</span><b id="sumName"></b></li>
+        <li><span>Phone</span><b id="sumPhone"></b></li>
+        <li><span>Service</span><b id="sumService"></b></li>
+        <li><span>When</span><b id="sumWhen"></b></li>
+        <li><span>Where</span><b id="sumPlace"></b></li>
+      </ul>
+      <div class="modal-actions">
+        <a href="#" id="sendSMS" class="btn btn-sms"><i class="fa-solid fa-comment-sms"></i> Send via Text Message</a>
+        <a href="#" id="sendWA" class="btn btn-wa" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> Send via WhatsApp</a>
+        <a href="#" id="sendMail" class="btn btn-outline"><i class="fa-solid fa-envelope"></i> Send via Email</a>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand">
+            <span class="brand-mono">KW</span>
+            <span><span class="brand-name" style="color:var(--cream)">Kalyn Whitney</span><br><span class="brand-tag">Hair Salon</span></span>
+          </a>
+          <p>Premium braids, locs and hair styling in Georgia. All styles and hair included, washing &amp; blow drying too. Home service available.</p>
+          <div class="socials">
+            <a href="https://www.facebook.com/profile.php?id=61575349932887" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="sms:4042594335" aria-label="Text us"><i class="fa-solid fa-comment-sms"></i></a>
+          </div>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html"><i class="fa-solid fa-chevron-right"></i> Home</a></li>
+            <li><a href="services.html"><i class="fa-solid fa-chevron-right"></i> Services</a></li>
+            <li><a href="pricing.html"><i class="fa-solid fa-chevron-right"></i> Pricing</a></li>
+            <li><a href="about.html"><i class="fa-solid fa-chevron-right"></i> About</a></li>
+            <li><a href="booking.html"><i class="fa-solid fa-chevron-right"></i> Book Now</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Popular Styles</h4>
+          <ul class="footer-links">
+            <li><a href="booking.html?service=Small%20Knotless"><i class="fa-solid fa-chevron-right"></i> Knotless Braids</a></li>
+            <li><a href="booking.html?service=Box%20Braids"><i class="fa-solid fa-chevron-right"></i> Box Braids</a></li>
+            <li><a href="booking.html?service=Butterfly%20Locs"><i class="fa-solid fa-chevron-right"></i> Butterfly Locs</a></li>
+            <li><a href="booking.html?service=Wig%20Install"><i class="fa-solid fa-chevron-right"></i> Wig Install</a></li>
+            <li><a href="booking.html?service=Kids%20Regular%20Braids"><i class="fa-solid fa-chevron-right"></i> Kids Braids</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Get In Touch</h4>
+          <ul class="footer-contact">
+            <li><i class="fa-solid fa-location-dot"></i> Georgia, United States</li>
+            <li><i class="fa-solid fa-phone"></i> <a href="tel:4042594335">(404) 259-4335</a></li>
+            <li><i class="fa-solid fa-envelope"></i> <a href="mailto:salon6052@gmail.com">salon6052@gmail.com</a></li>
+            <li><i class="fa-solid fa-clock"></i> Mon–Sun · 8:00 AM – 9:00 PM</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span class="year"></span> Kalyn Whitney Hair Salon. All rights reserved.</span>
+        <span>Made with <i class="fa-solid fa-heart" style="color:var(--gold)"></i> in Georgia</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="float-stack">
+    <button id="backTop" class="float-btn" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+    <a href="sms:4042594335" class="float-btn float-sms" aria-label="Text us"><i class="fa-solid fa-comment-sms"></i></a>
+    <a href="tel:4042594335" class="float-btn float-call" aria-label="Call us"><i class="fa-solid fa-phone"></i></a>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
